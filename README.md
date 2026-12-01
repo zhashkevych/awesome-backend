@@ -396,6 +396,7 @@ Trade-offs and capacity planning | Компромиссы и планирова�
 * ["System Design Interview" Vol I & II — Alex Xu](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)
 * [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview)
 * [System Design Cheatsheet](https://github.com/karanpratapsingh/system-design)
+* [Mentaro Backend Interview Questions](https://github.com/mrZedov/mentaro-interview-questions) — Free interview questions with answers on [System Design](https://github.com/mrZedov/mentaro-interview-questions/tree/main/system-design), [Backend Engineering](https://github.com/mrZedov/mentaro-interview-questions/tree/main/backend), [Microservices](https://github.com/mrZedov/mentaro-interview-questions/tree/main/microservices) and [REST API](https://github.com/mrZedov/mentaro-interview-questions/tree/main/rest-api).
 
 
 ## Newsletters, Podcasts & Blogs
