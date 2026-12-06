@@ -377,6 +377,7 @@ Cloud providers: AWS, GCP, Azure fundamentals | Клауд-провайдеры:
 * [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)
 * [Google Cloud Architecture Framework](https://cloud.google.com/architecture/framework)
 * [CNCF Landscape](https://landscape.cncf.io/)
+* [DevOps Registry Status MCP](https://github.com/theluckystrike/devops-registry-status-mcp) - Live operational status checks for npm, PyPI, Docker Hub, and GitHub Packages via zero-key MCP ([hosted](https://mcpstamp.com/free-servers/devops-registry-status-mcp/))
 
 
 ## System Design & Interviews
