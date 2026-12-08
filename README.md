@@ -268,6 +268,7 @@ Load and performance testing | Нагрузочное и performance тести�
 * [k6 — Modern Load Testing](https://k6.io/docs/)
 * [Google Testing Blog](https://testing.googleblog.com/)
 * [API Regression Testing: Catch Breaking Changes Early](https://keploy.io/blog/community/api-regression-testing)
+* [Testing Pyramid: Layers, Examples and How to Use It](https://keploy.io/blog/community/testing-pyramid)
 
 
 ## Design Patterns
