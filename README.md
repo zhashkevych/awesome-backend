@@ -396,6 +396,7 @@ Trade-offs and capacity planning | Компромиссы и планирова�
 * ["System Design Interview" Vol I & II — Alex Xu](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)
 * [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview)
 * [System Design Cheatsheet](https://github.com/karanpratapsingh/system-design)
+* [Grokking System Design (free GitHub companion)](https://github.com/design-gurus/grokking-system-design)
 
 
 ## Newsletters, Podcasts & Blogs
