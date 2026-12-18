@@ -163,6 +163,7 @@ Idempotency and error handling | Идемпотентность и обрабо�
 * [gRPC Docs](https://grpc.io/docs/) — official guide
 * [OpenAPI Specification](https://swagger.io/specification/)
 * [Idempotency in REST APIs (Stripe Engineering)](https://stripe.com/blog/idempotency)
+* [Meta WhatsApp Cloud API Raw-Body HMAC Webhook & Replay Locks](https://www.gurdharam.com/blog/whatsapp-cloud-api-hmac-webhook) — production guide & MIT Node.js verifier ([waba-raw-hmac](https://github.com/kinverylong-ai/waba-raw-hmac))
 
 ## Databases
 
