@@ -355,6 +355,7 @@ What are circuit breakers, retries, timeouts, bulkheads? | Что такое cir
 * [Circuit Breaker Pattern (Martin Fowler)](https://martinfowler.com/bliki/CircuitBreaker.html)
 * [Release It! patterns summary](https://www.pragprog.com/titles/mnee2/release-it-second-edition/)
 * [Awesome Scalability](https://github.com/binhnguyennus/awesome-scalability) — huge companion list
+* [go-ddd: Domain-Driven Design, CQRS, Outbox & Idempotency Template + Tutorial in Go](https://github.com/sklinkert/go-ddd)
 
 
 ## DevOps & CI/CD
