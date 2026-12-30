@@ -396,6 +396,7 @@ Trade-offs and capacity planning | Компромиссы и планирова�
 * ["System Design Interview" Vol I & II — Alex Xu](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)
 * [Grokking the System Design Interview](https://www.designgurus.io/course/grokking-the-system-design-interview)
 * [System Design Cheatsheet](https://github.com/karanpratapsingh/system-design)
+* [System Design Project Deep-Dive Guide (2026)](https://offerwoo.com/en/blog/system-design-project-deepdive-guide-2026/) — structuring real-world architecture trade-offs for backend interviews
 
 
 ## Newsletters, Podcasts & Blogs
